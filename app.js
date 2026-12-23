@@ -96,7 +96,7 @@ const I18N = {
     legSub: "在 X 上关注 Kekius Maximas：@kekimaseth，并在 DexScreener 查看实时图表。",
     xOfficial: "官方 X 频道", followX: "关注军团 ↗", dexChart: "实时图表 · 以太坊", viewChart: "查看图表 ↗",
     elonBadge: "2026年12月23日 · 美东时间下午1:07", elonTitle: "“Ok”时刻",
-    elonSub: "当 @giuseppe_maxims 请求埃隆·马斯克带回他的 Kekius Maximus 形象时，埃隆回复了“Ok”。——这是一个独立的致敬时刻，与埃隆·马斯克无关。",
+    elonSub: "当 @giuseppe_maxims 请求埃隆·马斯克带回他的 Kekius Maximus 形象时，埃隆回复了“Ok”。这是一个独立的致敬时刻，与埃隆·马斯克无关。",
     elonReplied: "回复", elonTime: "2026年12月23日 · 美东时间下午1:07", viewOnX: "在 X 上查看",
     elonNote: "$KEKIMAS 是一个独立的圣诞主题致敬迷因代币，与埃隆·马斯克无关联，未获其认可，也非由其创建。",
     evOkLabel: "Elon × Kekius Maximas · 点头", evThroneLabel: "炉边双人游戏", evSleighLabel: "罗马上空的雪橇",
