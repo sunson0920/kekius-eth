@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kekius Maximas ($KEKIMAS) · The Christmas Gladiator of Ethereum</title>
-<meta name="description" content="Kekius Maximas ($KEKIMAS) — Santa armor on, controller loaded. The Christmas gladiator of Ethereum. Pre-launch: CA 0xcomingsoon.">
+<meta name="description" content="Kekius Maximas ($KEKIMAS) — Santa armor on, controller loaded. The Christmas gladiator of Ethereum. Live on Ethereum. CA 0x99342b88c4fa3b53b4d21ef2fc70480ceaf1b03d.">
 <meta name="theme-color" content="#1a0608">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kekiusmaximas.fun/">
@@ -18,40 +18,29 @@
 <meta name="twitter:title" content="Kekius Maximas ($KEKIMAS) · Christmas on Ethereum">
 <meta name="twitter:description" content="Santa armor on. Controller loaded. The Christmas gladiator of Ethereum.">
 <meta name="twitter:image" content="https://kekiusmaximas.fun/assets/banner_3x1.jpg?v=3">
-<link rel="icon" type="image/png" href="assets/favicon.png?v=2">
+<link rel="icon" type="image/png" href="assets/favicon.png?v=4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+SC:wght@700;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero_colosseum_bg_poster.jpg?v=4">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
-
-<!-- Evergreen & holly wreath symbol (drawn outside the gold ring) -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<g id="xmasWreath">
-  <circle cx="200" cy="200" r="176" fill="none" stroke="#0f2a1d" stroke-width="30"/>
-  <circle cx="200" cy="200" r="176" fill="none" stroke="#1d4a31" stroke-width="22"/>
-  <g id="sprig">
-    <g fill="#1f5a38" stroke="#0b2416" stroke-width="1.2">
-      <path d="M200 8 l7 16 -5 0 8 14 -6 0 6 12 -20 0 6-12 -6 0 8-14 -5 0z"/>
-    </g>
-  </g>
-</g>
-</defs></svg>
 
 <canvas id="snowCanvas" aria-hidden="true"></canvas>
 
 <header class="topbar" id="topbar">
   <a class="brand" href="#top">
-    <span class="brand-mark"><img src="assets/logo.jpg?v=2" alt="" width="40" height="40"></span>
+    <span class="brand-mark"><img src="assets/logo.jpg?v=4" alt="" width="40" height="40"></span>
     <span class="brand-name">KEKIUS MAXIMAS</span>
   </a>
   <nav class="nav" aria-label="Sections">
-    <a href="#carol"><b>I.</b> <span data-i18n="nav1">Carol</span></a>
-    <a href="#gallery"><b>II.</b> <span data-i18n="nav2">Gallery</span></a>
-    <a href="#ledger"><b>III.</b> <span data-i18n="nav3">Ledger</span></a>
-    <a href="#acquire"><b>IV.</b> <span data-i18n="nav4">Acquire</span></a>
-    <a href="#legion"><b>V.</b> <span data-i18n="nav5">Legion</span></a>
+    <a href="#arena"><b>I.</b> <span data-i18n="nav1">Living Arena</span></a>
+    <a href="#carol"><b>II.</b> <span data-i18n="nav2">Carol</span></a>
+    <a href="#gallery"><b>III.</b> <span data-i18n="nav3">Gallery</span></a>
+    <a href="#forger"><b>IV.</b> <span data-i18n="nav4">Forger</span></a>
+    <a href="#ledger"><b>V.</b> <span data-i18n="nav5">Status</span></a>
+    <a href="#legion"><b>VI.</b> <span data-i18n="nav6">Legion</span></a>
   </nav>
   <div class="top-actions">
     <span class="chain-pill"><i></i> ETHEREUM</span>
@@ -61,264 +50,318 @@
 </header>
 
 <main id="top">
-<!-- HERO -->
-<section class="hero band-crimson">
-  <div class="hero-geo" aria-hidden="true">
-    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">
-      <g fill="none" stroke="#e8c26e" stroke-opacity=".12" stroke-width="2">
-        <circle cx="1180" cy="470" r="150"/><circle cx="1180" cy="470" r="250"/><circle cx="1180" cy="470" r="350"/><circle cx="1180" cy="470" r="450"/><circle cx="1180" cy="470" r="560"/><circle cx="1180" cy="470" r="680"/>
-        <path d="M1180 470 L1180 -210 M1180 470 L520 470 M1180 470 L1840 470 M1180 470 L700 -10 M1180 470 L1660 -10 M1180 470 L600 300 M1180 470 L1760 300 M1180 470 L780 880 M1180 470 L1580 880"/>
-      </g>
-      <g fill="none" stroke="#c9954a" stroke-opacity=".2" stroke-width="3">
-        <path d="M40 900 V560 A90 90 0 0 1 220 560 V900"/>
-        <path d="M240 900 V560 A90 90 0 0 1 420 560 V900"/>
-        <path d="M440 900 V560 A90 90 0 0 1 620 560 V900"/>
-        <path d="M640 900 V560 A90 90 0 0 1 820 560 V900"/>
-        <path d="M840 900 V560 A90 90 0 0 1 1020 560 V900"/>
-        <path d="M1040 900 V560 A90 90 0 0 1 1220 560 V900"/>
-        <path d="M1240 900 V560 A90 90 0 0 1 1420 560 V900"/>
-        <path d="M1440 900 V560 A90 90 0 0 1 1620 560 V900"/>
-        <path d="M0 540 H1600 M0 520 H1600" stroke-opacity=".16"/>
-      </g>
-    </svg>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="hero">
+  <div class="hero-media" aria-hidden="true">
+    <video class="bg-video" id="heroBg" data-video="bg" muted loop playsinline preload="none" poster="assets/hero_colosseum_bg_poster.jpg?v=4" data-src="assets/hero_colosseum_bg.mp4?v=4"></video>
+    <div class="hero-veil"></div>
   </div>
-  <div class="hero-glow" aria-hidden="true"></div>
-  <div class="garland garland-top" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="eyebrow"><span class="rule"></span><span data-i18n="eyebrow">ETHEREUM MAINNET · CHRISTMAS MMXXVI</span><span class="rule"></span></p>
-      <h1 class="hero-title">KEKIUS <span class="gold">MAXIMAS.</span></h1>
-      <p class="ticker-badge"><span>$KEKIMAS</span></p>
+      <h1 class="hero-title"><span>KEKIUS</span> <span>MAXIMAS<span class="dot">.</span></span></h1>
+      <div class="hero-badges">
+        <span class="ticker-pill">$KEKIMAS</span>
+        <span class="live-pill"><i></i><span data-i18n="liveEth">Live · Ethereum</span></span>
+      </div>
       <p class="hero-tag" data-i18n="tag">Santa armor on. Controller loaded. The Christmas gladiator of Ethereum.</p>
       <div class="ca-bar">
         <span class="ca-label">CA</span>
-        <code class="ca-text" data-ca></code>
+        <code data-ca></code>
         <button class="copy-btn" type="button" data-copy="ca"><span data-i18n="copy">Copy</span></button>
       </div>
-      <div class="hero-btns">
-        <a class="btn btn-gold" data-uniswap href="#" target="_blank" rel="noopener"><span data-i18n="buyBtn">Buy $KEKIMAS</span></a>
-        <a class="btn btn-ghost" data-dex href="#" target="_blank" rel="noopener">DexScreener ↗</a>
-        <a class="btn btn-ghost" data-etherscan href="#" target="_blank" rel="noopener">Etherscan ↗</a>
-        <a class="btn btn-ghost" data-gmgn href="#" target="_blank" rel="noopener">GMGN ↗</a>
-      </div>
-      <div class="hero-meta">
-        <span><b data-i18n="kChain">Chain</b> Ethereum</span>
-        <span><b data-i18n="kStatus">Status</b> <span data-i18n="prelaunch">Pre-Launch</span></span>
-        <span><b data-i18n="kSeason">Season</b> Xmas '26</span>
+      <div class="hero-actions">
+        <a class="btn btn-gold btn-lg" data-uniswap href="#" target="_blank" rel="noopener"><span data-i18n="buyBtn">Buy $KEKIMAS</span></a>
+        <a class="btn btn-ghost" data-dex href="#" target="_blank" rel="noopener">DexScreener <span class="ar">↗</span></a>
+        <a class="btn btn-ghost" data-x href="#" target="_blank" rel="noopener">X · @kekimaseth <span class="ar">↗</span></a>
       </div>
     </div>
-    <div class="hero-art">
-      <div class="aureus" id="aureus">
-        <svg class="wreath" viewBox="0 0 400 400" aria-hidden="true" id="wreathSvg"></svg>
-        <div class="ring-outer"></div>
-        <div class="ring-inner">
-          <img src="assets/logo.jpg?v=2" alt="Kekius Maximas — Santa gladiator Pepe in bronze Roman armor and a Santa hat, holding a controller" width="832" height="832">
+
+    <div class="hero-stage">
+      <div class="arch" id="heroArch">
+        <svg class="wreath-svg" id="wreathSvg" viewBox="0 0 400 460" aria-hidden="true"></svg>
+        <div class="arch-frame">
+          <div class="arch-inner">
+            <video class="hero-clip" id="heroClip" data-video="clip" muted loop playsinline preload="none" poster="assets/clip_throne_hero_poster.jpg?v=4" data-src="assets/clip_throne_hero.mp4?v=4" aria-label="Santa Gladiator Kekius Maximas gaming in the Colosseum"></video>
+          </div>
         </div>
-        <div class="aureus-plate"><span>SPQR</span><i>·</i><span>$KEKIMAS</span><i>·</i><span>XMAS '26</span></div>
+        <div class="arch-plaque"><span>SPQR</span><i>✦</i><span>XMAS MMXXVI</span></div>
+        <div class="ribbon-tails" aria-hidden="true"><span></span><span></span></div>
       </div>
+    </div>
+  </div>
+
+  <div class="ledger-ribbon" id="stats">
+    <div class="wrap ribbon-inner">
+      <div class="ribbon-label"><i class="live-dot" id="ledgerDot"></i><span id="ledgerLabel" data-i18n="liveLedger">LIVE HOLIDAY LEDGER</span></div>
+      <div class="stat"><span class="stat-k" data-i18n="price">Price USD</span><span class="stat-v" id="sPrice">--</span></div>
+      <div class="stat"><span class="stat-k" data-i18n="mcap">Market Cap</span><span class="stat-v" id="sMcap">--</span></div>
+      <div class="stat"><span class="stat-k" data-i18n="liq">Liquidity</span><span class="stat-v" id="sLiq">--</span></div>
+      <div class="stat"><span class="stat-k" data-i18n="vol">24h Volume</span><span class="stat-v" id="sVol">--</span></div>
+      <div class="stat"><span class="stat-k" data-i18n="chg">24h Change</span><span class="stat-v" id="sChg">--</span></div>
+      <div class="stat"><span class="stat-k" data-i18n="kChain">Chain</span><span class="stat-v serif">Ethereum</span></div>
     </div>
   </div>
 </section>
 
-<!-- HOLIDAY LEDGER STRIP -->
-<section class="ledger" aria-label="Ledger">
-  <div class="wrap ledger-grid">
-    <div class="ledger-live"><span class="dot" id="ledgerDot"></span><span id="ledgerLabel" data-i18n="holidayLedger">IMPERIAL HOLIDAY LEDGER</span></div>
-    <div class="stat"><span class="stat-k" data-i18n="price">Price USD</span><span class="stat-v" id="sPrice">--</span></div>
-    <div class="stat"><span class="stat-k" data-i18n="mcap">Market Cap</span><span class="stat-v" id="sMcap">--</span></div>
-    <div class="stat"><span class="stat-k" data-i18n="liq">Liquidity</span><span class="stat-v" id="sLiq">--</span></div>
-    <div class="stat"><span class="stat-k" data-i18n="vol">24h Volume</span><span class="stat-v" id="sVol">--</span></div>
-    <div class="stat"><span class="stat-k" data-i18n="kChain">Chain</span><span class="stat-v serif">Ethereum</span></div>
-    <div class="stat"><span class="stat-k" data-i18n="kSeason">Season</span><span class="stat-v serif">Xmas '26</span></div>
-  </div>
-</section>
-
-<!-- I. CAROL -->
-<section class="carol band-marble" id="carol">
+<!-- ===================== I. LIVING ARENA ===================== -->
+<section class="arena band-pine" id="arena">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <div>
         <p class="sec-num">I.</p>
-        <h2 class="sec-title" data-i18n="carolTitle">The Carol of the Arena</h2>
-        <p class="sec-sub" data-i18n="carolSub">Four winter chapters — how a gladiator frog put on the Santa hat and marched into a Roman Christmas.</p>
+        <h2 class="sec-title" data-i18n="arenaTitle">The Living Arena</h2>
+        <p class="sec-sub" data-i18n="arenaSub">Three moving scenes of the Santa gladiator — click any reel to watch it full screen.</p>
       </div>
-      <div class="seal" aria-hidden="true"><span>XMAS</span><small>· $KEKIMAS · ETH ·</small></div>
+      <div class="count-pill" data-i18n="reelCount">3 MOVING SCENES</div>
     </div>
-    <div class="chapters">
-      <article class="chapter">
-        <div class="plaque"><span class="pl-num">I</span><span class="pl-name" data-i18n="ch1n">The Santa Gladiator</span></div>
-        <h3 data-i18n="ch1t">Armor of Bronze, Hat of Velvet</h3>
+
+    <div class="reel-grid">
+      <figure class="reel reel-lead reveal" data-reel="0" tabindex="0" role="button">
+        <div class="reel-frame">
+          <video data-video="clip" muted loop playsinline preload="none" poster="assets/clip_sleigh_chariot_poster.jpg?v=4" data-src="assets/clip_sleigh_chariot.mp4?v=4"></video>
+          <div class="reel-cap">
+            <span class="reel-k" data-i18n="sc1k">Scene I · Flight Over Rome</span>
+            <span class="reel-t" data-i18n="sc1t">The Sleigh Chariot</span>
+          </div>
+          <span class="reel-expand" aria-hidden="true">⤢</span>
+        </div>
+      </figure>
+      <figure class="reel reveal" data-reel="1" tabindex="0" role="button">
+        <div class="reel-frame">
+          <video data-video="clip" muted loop playsinline preload="none" poster="assets/clip_tree_salute_poster.jpg?v=4" data-src="assets/clip_tree_salute.mp4?v=4"></video>
+          <div class="reel-cap">
+            <span class="reel-k" data-i18n="sc2k">Scene II · Oath of the Evergreen</span>
+            <span class="reel-t" data-i18n="sc2t">Salute Before the Tree</span>
+          </div>
+          <span class="reel-expand" aria-hidden="true">⤢</span>
+        </div>
+      </figure>
+      <figure class="reel reveal" data-reel="2" tabindex="0" role="button">
+        <div class="reel-frame">
+          <video data-video="clip" muted loop playsinline preload="none" poster="assets/clip_fireside_game_poster.jpg?v=4" data-src="assets/clip_fireside_game.mp4?v=4"></video>
+          <div class="reel-cap">
+            <span class="reel-k" data-i18n="sc3k">Scene III · Fireside Victory</span>
+            <span class="reel-t" data-i18n="sc3t">Gaming by the Fire</span>
+          </div>
+          <span class="reel-expand" aria-hidden="true">⤢</span>
+        </div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== II. CAROL ===================== -->
+<section class="carol band-marble" id="carol">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="sec-num crimson">II.</p>
+        <h2 class="sec-title dark" data-i18n="carolTitle">The Carol of the Arena</h2>
+        <p class="sec-sub dark" data-i18n="carolSub">Four winter chapters — how a gladiator frog put on the Santa hat and marched into a Roman Christmas.</p>
+      </div>
+    </div>
+
+    <article class="spread reveal">
+      <span class="wm" aria-hidden="true">I</span>
+      <div class="spread-art arch-art"><img src="assets/art_04_snow_legion.jpg?v=4" alt="Santa Gladiator Kekius Maximas on a snowy Roman balcony" loading="lazy" width="1280" height="720"></div>
+      <div class="spread-copy">
+        <p class="spread-k"><span>I</span> · <b data-i18n="ch1n">The Santa Gladiator</b></p>
+        <h3 data-i18n="ch1t">Bronze Armor, Velvet Cloak</h3>
         <p data-i18n="ch1p">Pepe the Frog, the gladiator of the arena, trades his laurel for a plush crimson Santa hat and a fur-trimmed commander's cloak. Bronze armor polished, controller loaded — Kekius Maximas is ready for the winter games.</p>
-      </article>
-      <article class="chapter">
-        <div class="plaque"><span class="pl-num">II</span><span class="pl-name" data-i18n="ch2n">Inspired by Kekius Maximus</span></div>
+      </div>
+    </article>
+
+    <div class="seal-row reveal" aria-hidden="true"><span class="hair"></span><div class="seal"><span>XMAS</span><small>· MMXXVI · ETH ·</small></div><span class="hair"></span></div>
+
+    <article class="spread spread-rev reveal">
+      <span class="wm" aria-hidden="true">II</span>
+      <div class="spread-art"><img src="assets/art_02_colosseum_tree.jpg?v=4" alt="Santa Gladiator Kekius Maximas before the colossal Colosseum Christmas tree" loading="lazy" width="1280" height="720"></div>
+      <div class="spread-copy">
+        <p class="spread-k"><span>II</span> · <b data-i18n="ch2n">Born from Cultural Fire</b></p>
         <h3 data-i18n="ch2t">A Legend Born on New Year's Eve</h3>
         <p data-i18n="ch2p">On December 31, 2024, Elon Musk changed his X display name to "Kekius Maximus" and adopted the gladiator Pepe image, turning the Roman-armored frog into a global meme. That cultural moment is the inspiration for Kekius Maximas ($KEKIMAS) — a separate Christmas tribute, not the original token.</p>
-      </article>
-      <article class="chapter">
-        <div class="plaque"><span class="pl-num">III</span><span class="pl-name" data-i18n="ch3n">Christmas Eve in Rome</span></div>
-        <h3 data-i18n="ch3t">Snow Falls on the Colosseum</h3>
-        <p data-i18n="ch3p">Snow settles on the ancient arches, pine garlands hang between the columns, golden torches burn and a giant evergreen glows at the heart of the Colosseum. The arena becomes the grandest Christmas square in Rome.</p>
-      </article>
-      <article class="chapter">
-        <div class="plaque"><span class="pl-num">IV</span><span class="pl-name" data-i18n="ch4n">Forged on Ethereum</span></div>
-        <h3 data-i18n="ch4t">The Winter Legion Gathers</h3>
-        <p data-i18n="ch4p">$KEKIMAS is forged for Ethereum mainnet. The contract address will be carved here as 0xcomingsoon until launch — always verify the official CA from this site before trading.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- II. GALLERY -->
-<section class="gallery band-pine" id="gallery">
-  <div class="wrap">
-    <div class="sec-head light">
-      <div>
-        <p class="sec-num">II.</p>
-        <h2 class="sec-title" data-i18n="galTitle">Christmas in the Colosseum</h2>
-        <p class="sec-sub" data-i18n="galSub">Original artworks of the Santa gladiator. Click any piece to view and download it in full size.</p>
       </div>
-      <span class="chain-pill big"><i></i> <span data-i18n="artCount">4 ORIGINAL ARTWORKS</span></span>
-    </div>
-    <div class="bento">
-      <figure class="tile tile-a" data-art="0" tabindex="0" role="button">
-        <img src="assets/art_01_sleigh_chariot.jpg?v=2" alt="Santa gladiator Kekius Maximas riding a golden chariot sleigh pulled by golden reindeer above the Colosseum" loading="lazy" width="1280" height="720">
-        <figcaption><b>I</b><span data-i18n="art1">The Sleigh Chariot</span></figcaption>
-      </figure>
-      <figure class="tile tile-b" data-art="1" tabindex="0" role="button">
-        <img src="assets/art_02_colosseum_tree.jpg?v=2" alt="Santa gladiator Kekius Maximas raising a golden sword before a giant Christmas tree inside the Colosseum" loading="lazy" width="1152" height="864">
-        <figcaption><b>II</b><span data-i18n="art2">The Colosseum Tree</span></figcaption>
-      </figure>
-      <figure class="tile tile-c" data-art="2" tabindex="0" role="button">
-        <img src="assets/art_03_fireside_gifts.jpg?v=2" alt="Santa gladiator Kekius Maximas gaming by a Roman marble fireplace surrounded by gifts" loading="lazy" width="1152" height="864">
-        <figcaption><b>III</b><span data-i18n="art3">Fireside &amp; Gifts</span></figcaption>
-      </figure>
-      <figure class="tile tile-d" data-art="3" tabindex="0" role="button">
-        <img src="assets/art_04_snow_legion.jpg?v=2" alt="Santa gladiator Kekius Maximas on a snowy marble balcony overlooking the torch-lit Colosseum" loading="lazy" width="1280" height="720">
-        <figcaption><b>IV</b><span data-i18n="art4">Night of the Snow Legion</span></figcaption>
-      </figure>
-    </div>
+    </article>
+
+    <article class="spread reveal">
+      <span class="wm" aria-hidden="true">III</span>
+      <div class="spread-art arch-art"><img src="assets/art_01_sleigh_chariot.jpg?v=4" alt="Santa Gladiator Kekius Maximas riding the golden sleigh chariot over Rome" loading="lazy" width="1280" height="720"></div>
+      <div class="spread-copy">
+        <p class="spread-k"><span>III</span> · <b data-i18n="ch3n">Christmas Eve Over Rome</b></p>
+        <h3 data-i18n="ch3t">Snow Falls on the Colosseum</h3>
+        <p data-i18n="ch3p">Snow settles on the ancient arches, pine garlands hang between the columns and golden torches burn. High above, the sleigh chariot crosses the Roman sky — and the community turns the arena into the grandest Christmas legend in Rome.</p>
+      </div>
+    </article>
+
+    <article class="spread spread-rev reveal">
+      <span class="wm" aria-hidden="true">IV</span>
+      <div class="spread-art"><img src="assets/art_08_trevi_wishes.jpg?v=4" alt="Santa Gladiator Kekius Maximas tossing a gold coin into a snowy Rome fountain" loading="lazy" width="1152" height="864"></div>
+      <div class="spread-copy">
+        <p class="spread-k"><span>IV</span> · <b data-i18n="ch4n">Forged on Ethereum</b></p>
+        <h3 data-i18n="ch4t">The Winter Legion Gathers</h3>
+        <p data-i18n="ch4p">$KEKIMAS is forged for Ethereum mainnet and is now live. The official contract address is <code class="inline-ca" data-ca></code> — always verify the official CA from this site before trading.</p>
+      </div>
+    </article>
   </div>
 </section>
 
-<!-- III. LEDGER -->
-<section class="cledger band-crimson" id="ledger">
+<!-- ===================== III. GALLERY ===================== -->
+<section class="gallery band-burgundy" id="gallery">
   <div class="wrap">
-    <div class="sec-head light">
+    <div class="sec-head reveal">
       <div>
         <p class="sec-num">III.</p>
-        <h2 class="sec-title" data-i18n="ledTitle">Contract &amp; Launch Status</h2>
-        <p class="sec-sub" data-i18n="ledSub">The Ethereum contract dossier for $KEKIMAS. Live chart and market data appear here automatically at launch.</p>
+        <h2 class="sec-title" data-i18n="galTitle">Gallery of the Colosseum</h2>
+        <p class="sec-sub" data-i18n="galSub">Eight original artworks of the Santa gladiator's Christmas in Rome. Click any piece to view and download it in full size.</p>
       </div>
-      <span class="chain-pill big"><i></i> <span data-i18n="ethOnly">ETHEREUM MAINNET</span></span>
-    </div>
-    <div class="arena-grid">
-      <div class="chart-frame" id="chartFrame">
-        <div class="frame-top"><span>$KEKIMAS / WETH</span><span>UNISWAP</span></div>
-        <iframe id="chart" title="DexScreener live chart for $KEKIMAS" loading="lazy" hidden></iframe>
-        <div class="prelaunch-panel" id="prelaunchPanel">
-          <div class="pp-seal" aria-hidden="true"><span>SPQR</span></div>
-          <p class="pp-kicker" data-i18n="ppKicker">LAUNCH COUNTDOWN</p>
-          <h3 class="pp-title" id="cdTitle" data-i18n="cdXmas">Until Christmas</h3>
-          <div class="countdown" id="countdown">
-            <div><b id="cdD">--</b><span data-i18n="days">Days</span></div>
-            <div><b id="cdH">--</b><span data-i18n="hours">Hours</span></div>
-            <div><b id="cdM">--</b><span data-i18n="mins">Minutes</span></div>
-            <div><b id="cdS">--</b><span data-i18n="secs">Seconds</span></div>
-          </div>
-          <ul class="checklist">
-            <li class="done"><i>✓</i><span data-i18n="ck1">Brand, Santa artwork &amp; website forged</span></li>
-            <li class="done"><i>✓</i><span data-i18n="ck2">Ethereum launch prepared</span></li>
-            <li><i>III</i><span data-i18n="ck3">Official contract address published here</span></li>
-            <li><i>IV</i><span data-i18n="ck4">Uniswap liquidity live &amp; DexScreener chart unlocked</span></li>
-          </ul>
-        </div>
-      </div>
-      <aside class="dossier">
-        <h3 class="dossier-title"><span data-i18n="dossier">Contract Dossier</span></h3>
-        <div class="d-row d-addr">
-          <span class="d-k" data-i18n="kCA">Contract Address</span>
-          <div class="d-copy"><code data-ca></code><button class="copy-btn sm" type="button" data-copy="ca"><span data-i18n="copy">Copy</span></button></div>
-        </div>
-        <div class="d-specs">
-          <div class="d-spec"><span class="d-k" data-i18n="kToken">Token</span><span class="d-v">Kekius Maximas</span></div>
-          <div class="d-spec"><span class="d-k" data-i18n="kTicker">Ticker</span><span class="d-v">$KEKIMAS</span></div>
-          <div class="d-spec"><span class="d-k" data-i18n="kChain">Chain</span><span class="d-v">Ethereum</span></div>
-          <div class="d-spec"><span class="d-k">DEX</span><span class="d-v" data-i18n="dexAtLaunch">Uniswap (at launch)</span></div>
-          <div class="d-spec d-wide"><span class="d-k" data-i18n="kStatus">Status</span><span class="d-v status-v" id="statusV" data-i18n="statusPre">Pre-Launch / Config Ready</span></div>
-        </div>
-        <div class="pressure" id="pressureBox" hidden>
-          <div class="p-head"><span data-i18n="pressure">24h Buy vs Sell Pressure</span><span class="p-ratio" id="pRatio">--</span></div>
-          <div class="p-bar"><div class="p-buy" id="pBuy" style="width:50%"></div><div class="p-sell" id="pSell" style="width:50%"></div></div>
-          <div class="p-foot"><span class="buy-c"><i></i><span data-i18n="buys">Buys</span> <b id="pBuys">--</b></span><span class="sell-c"><span data-i18n="sells">Sells</span> <b id="pSells">--</b><i></i></span></div>
-        </div>
-        <p class="dossier-note" data-i18n="dossierNote">Pre-launch: the contract is shown as 0xcomingsoon. Beware of fake contracts — only trust the CA published on this website.</p>
-        <div class="dossier-links">
-          <a data-etherscan href="#" target="_blank" rel="noopener">Etherscan ↗</a>
-          <a data-dex href="#" target="_blank" rel="noopener">DexScreener ↗</a>
-          <a data-gmgn href="#" target="_blank" rel="noopener">GMGN ↗</a>
-        </div>
-      </aside>
+      <div class="count-pill" data-i18n="artCount">8 ORIGINAL ARTWORKS</div>
     </div>
   </div>
+  <div class="marquee" id="marqueeTop" data-dir="left"></div>
+  <div class="marquee" id="marqueeBottom" data-dir="right"></div>
 </section>
 
-<!-- IV. ACQUIRE -->
-<section class="acquire band-marble" id="acquire">
+<!-- ===================== IV. FORGER ===================== -->
+<section class="forger band-marble" id="forger">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head reveal">
       <div>
-        <p class="sec-num">IV.</p>
-        <h2 class="sec-title" data-i18n="acqTitle">Join the Winter Legion</h2>
-        <p class="sec-sub" data-i18n="acqSub">Four steps from citizen to Christmas gladiator.</p>
+        <p class="sec-num crimson">IV.</p>
+        <h2 class="sec-title dark" data-i18n="fgTitle">Forge Your Legion Card</h2>
+        <p class="sec-sub dark" data-i18n="fgSub">Carve your name into a Roman Christmas poster, choose your scene and rank, then download it or share it on X.</p>
       </div>
     </div>
-    <ol class="steps">
-      <li class="step"><div class="crest"><span>I</span></div><h3 data-i18n="st1t">Prepare Wallet</h3><p data-i18n="st1p">Install MetaMask, Rabby or another Ethereum wallet and keep your recovery phrase safe.</p></li>
-      <li class="step"><div class="crest"><span>II</span></div><h3 data-i18n="st2t">Fund ETH</h3><p data-i18n="st2p">Buy ETH on an exchange and withdraw it to your wallet on Ethereum mainnet, keeping some for gas.</p></li>
-      <li class="step"><div class="crest"><span>III</span></div><h3 data-i18n="st3t">Check Official CA</h3><p data-i18n="st3p">Wait for the official $KEKIMAS contract address to replace 0xcomingsoon on this site, then copy it exactly.</p></li>
-      <li class="step"><div class="crest"><span>IV</span></div><h3 data-i18n="st4t">Enter the Arena</h3><p data-i18n="st4p">Swap ETH for $KEKIMAS on Uniswap, add it to your wallet and join the winter legion.</p></li>
-    </ol>
-    <div class="quickbar">
-      <div class="qb-ca"><span class="ca-label">CA</span><code data-ca></code></div>
-      <div class="qb-actions">
-        <button class="btn btn-bronze" type="button" data-copy="ca"><span data-i18n="copyCA">Copy CA</span></button>
-        <a class="btn btn-crimson" data-uniswap href="#" target="_blank" rel="noopener"><span data-i18n="swapUni">Swap on Uniswap</span></a>
+    <div class="forger-grid">
+      <div class="forger-controls reveal">
+        <label class="fg-field">
+          <span class="fg-label" data-i18n="fgHandle">Gladiator / X Handle</span>
+          <input type="text" id="fgHandle" maxlength="22" placeholder="@kekimaseth" autocomplete="off" spellcheck="false">
+        </label>
+        <div class="fg-field">
+          <span class="fg-label" data-i18n="fgScene">Scene Artwork</span>
+          <div class="fg-scenes" id="fgScenes" role="radiogroup" aria-label="Scene artwork"></div>
+        </div>
+        <div class="fg-field">
+          <span class="fg-label" data-i18n="fgRank">Legion Rank</span>
+          <div class="fg-ranks" id="fgRanks" role="radiogroup" aria-label="Legion rank"></div>
+        </div>
+        <div class="fg-field">
+          <span class="fg-label" data-i18n="fgLang">Poster Language</span>
+          <div class="fg-lang" role="radiogroup" aria-label="Poster language">
+            <button type="button" class="chip active" data-plang="en">EN</button>
+            <button type="button" class="chip" data-plang="zh">中文</button>
+          </div>
+        </div>
+        <div class="fg-actions">
+          <button type="button" class="btn btn-crimson btn-lg" id="fgDownload"><span data-i18n="fgDownload">Download Poster (PNG)</span></button>
+          <a class="btn btn-outline btn-lg" id="fgShare" href="#" target="_blank" rel="noopener"><span data-i18n="fgShare">Share on X ↗</span></a>
+        </div>
+      </div>
+      <div class="forger-preview reveal">
+        <div class="preview-frame">
+          <canvas id="posterCanvas" width="1080" height="1350" aria-label="Legion card preview"></canvas>
+        </div>
+        <p class="preview-note" data-i18n="fgNote">1080 × 1350 PNG · rendered live in your browser</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- V. LEGION -->
-<section class="legion" id="legion">
+<!-- ===================== V. LEDGER & ACQUIRE ===================== -->
+<section class="ledger band-porphyry" id="ledger">
   <div class="wrap">
-    <div class="sec-head light center">
+    <div class="sec-head reveal">
       <div>
         <p class="sec-num">V.</p>
-        <h2 class="sec-title" data-i18n="legTitle">Rally the Sleigh</h2>
-        <p class="sec-sub" data-i18n="legSub">Follow Kekius Maximas on X @kekimaseth, and find the Ethereum records below. Telegram is coming soon.</p>
+        <h2 class="sec-title" data-i18n="ledTitle">Launch Ledger &amp; Acquire</h2>
+        <p class="sec-sub" data-i18n="ledSub">The official Ethereum contract dossier, the live DexScreener chart, and four steps to join the winter legion.</p>
+      </div>
+      <div class="count-pill live"><i></i><span data-i18n="liveEth">Live · Ethereum</span></div>
+    </div>
+
+    <div class="ledger-grid">
+      <div class="ledger-left reveal">
+        <div class="chart-frame" id="chartFrame" hidden>
+          <iframe id="chart" title="DexScreener chart for $KEKIMAS" loading="lazy" allowtransparency="true"></iframe>
+        </div>
+        <div class="dossier">
+          <div class="dossier-head"><span data-i18n="dossier">Contract Dossier</span><span class="dossier-eth" data-i18n="ethOnly">ETHEREUM MAINNET</span></div>
+          <div class="dossier-ca">
+            <span class="ca-label">CA</span>
+            <code data-ca></code>
+            <button class="copy-btn" type="button" data-copy="ca"><span data-i18n="copy">Copy</span></button>
+          </div>
+          <dl class="dossier-rows">
+            <div><dt data-i18n="kToken">Token</dt><dd>Kekius Maximas</dd></div>
+            <div><dt data-i18n="kTicker">Ticker</dt><dd>$KEKIMAS</dd></div>
+            <div><dt data-i18n="kChain">Chain</dt><dd>Ethereum</dd></div>
+            <div><dt>DEX</dt><dd data-i18n="dexLive">Uniswap</dd></div>
+            <div><dt data-i18n="kStatus">Status</dt><dd class="status-live"><i></i><span data-i18n="statusLive">Live · Ethereum</span></dd></div>
+          </dl>
+          <div class="pressure" id="pressureBox">
+            <div class="pressure-head"><span data-i18n="pressure">24h Buy vs Sell Pressure</span><span id="pRatio">--</span></div>
+            <div class="pressure-bar"><span id="pBuy"></span><span id="pSell"></span></div>
+            <div class="pressure-foot"><span><i class="b"></i><span data-i18n="buys">Buys</span> <b id="pBuys">--</b></span><span><b id="pSells">--</b> <span data-i18n="sells">Sells</span><i class="s"></i></span></div>
+          </div>
+          <p class="dossier-note" data-i18n="dossierNote">Always verify the contract address before trading. Only trust the CA published on this website.</p>
+        </div>
+        <div class="countdown-strip">
+          <span class="cd-k" id="cdTitle" data-i18n="cdXmas">Until Christmas</span>
+          <div class="cd-units">
+            <span><b id="cdD">--</b><small data-i18n="days">Days</small></span><i>:</i>
+            <span><b id="cdH">--</b><small data-i18n="hours">Hours</small></span><i>:</i>
+            <span><b id="cdM">--</b><small data-i18n="mins">Minutes</small></span><i>:</i>
+            <span><b id="cdS">--</b><small data-i18n="secs">Seconds</small></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ledger-right reveal" id="acquire">
+        <h3 class="steps-title" data-i18n="acqTitle">Join the Winter Legion</h3>
+        <ol class="steps">
+          <li class="step"><span class="step-num">I</span><div><h4 data-i18n="st1t">Prepare Wallet</h4><p data-i18n="st1p">Install MetaMask, Rabby or another Ethereum wallet and keep your recovery phrase safe.</p></div></li>
+          <li class="step"><span class="step-num">II</span><div><h4 data-i18n="st2t">Fund ETH</h4><p data-i18n="st2p">Buy ETH on an exchange and withdraw it to your wallet on Ethereum mainnet, keeping some for gas.</p></div></li>
+          <li class="step"><span class="step-num">III</span><div><h4 data-i18n="st3t">Verify Official CA</h4><p data-i18n="st3p">Copy the official $KEKIMAS contract address from this site and paste it into Uniswap.</p><code class="step-ca" data-ca></code></div></li>
+          <li class="step"><span class="step-num">IV</span><div><h4 data-i18n="st4t">Enter Uniswap</h4><p data-i18n="st4p">Swap ETH for $KEKIMAS on Uniswap, add it to your wallet and join the winter legion.</p></div></li>
+        </ol>
+        <div class="steps-actions">
+          <a class="btn btn-gold btn-lg" data-uniswap href="#" target="_blank" rel="noopener"><span data-i18n="swapUni">Swap on Uniswap</span> ↗</a>
+          <button class="btn btn-ghost btn-lg" type="button" data-copy="ca"><span data-i18n="copyCA">Copy CA</span></button>
+        </div>
       </div>
     </div>
-    <div class="channels">
-      <a class="chan chan-main" data-x href="#" target="_blank" rel="noopener">
-        <span class="chan-ico"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span>
-        <span class="chan-name">X</span><span class="chan-handle" data-social="x"></span><span class="chan-go">↗</span>
+  </div>
+</section>
+
+<!-- ===================== VI. FINALE ===================== -->
+<section class="finale" id="legion">
+  <div class="finale-media" aria-hidden="true">
+    <video class="bg-video" id="finaleBg" data-video="bg" muted loop playsinline preload="none" poster="assets/hero_colosseum_bg_poster.jpg?v=4" data-src="assets/hero_colosseum_bg.mp4?v=4"></video>
+    <div class="finale-veil"></div>
+  </div>
+  <div class="wrap finale-inner">
+    <p class="sec-num">VI.</p>
+    <h2 class="finale-title"><span data-i18n="finA">RALLY THE</span> <span class="gold" data-i18n="finB">SLEIGH.</span></h2>
+    <p class="finale-sub" data-i18n="legSub">Follow Kekius Maximas on X @kekimaseth and watch the live chart on DexScreener.</p>
+
+    <div class="finale-grid">
+      <a class="chan chan-x" data-x href="#" target="_blank" rel="noopener">
+        <span class="chan-ico"><svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span>
+        <span class="chan-body">
+          <small data-i18n="xOfficial">Official X Channel</small>
+          <b data-social="x">@kekimaseth</b>
+          <span class="chan-cta" data-i18n="followX">Follow the legion ↗</span>
+        </span>
       </a>
-      <a class="chan chan-main" data-tg href="#" target="_blank" rel="noopener">
-        <span class="chan-ico"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></span>
-        <span class="chan-name">Telegram</span><span class="chan-handle" data-social="tg"></span><span class="chan-go">↗</span>
-      </a>
-      <a class="chan" data-dex href="#" target="_blank" rel="noopener">
-        <span class="chan-ico"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 17l5-6 4 3 5-7 4 4"/><path fill="none" stroke="currentColor" stroke-width="2" d="M3 21h18"/></svg></span>
-        <span class="chan-name">DexScreener</span><span class="chan-handle">Ethereum</span><span class="chan-go">↗</span>
-      </a>
-      <a class="chan" data-etherscan href="#" target="_blank" rel="noopener">
-        <span class="chan-ico"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 2l8 4.5v11L12 22l-8-4.5v-11z"/><path fill="none" stroke="currentColor" stroke-width="2" d="M12 2v20M4 6.5l8 4.5 8-4.5"/></svg></span>
-        <span class="chan-name">Etherscan</span><span class="chan-handle">Ethereum</span><span class="chan-go">↗</span>
-      </a>
-      <a class="chan" data-gmgn href="#" target="_blank" rel="noopener">
-        <span class="chan-ico"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 4v16h16"/><rect x="7" y="10" width="3" height="7" fill="currentColor"/><rect x="12" y="6" width="3" height="11" fill="currentColor"/><rect x="17" y="12" width="3" height="5" fill="currentColor"/></svg></span>
-        <span class="chan-name">GMGN</span><span class="chan-handle">Ethereum</span><span class="chan-go">↗</span>
+      <a class="chan chan-dex" data-dex href="#" target="_blank" rel="noopener">
+        <span class="chan-ico chan-ico-dex"><svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 19V11M9 19V6M14 19v-9M19 19V4"/><path fill="none" stroke="currentColor" stroke-width="1.4" d="M4 13v4M9 8.5v7M14 12v4.5M19 6.5v9"/></svg></span>
+        <span class="chan-body">
+          <small data-i18n="dexChart">Live Chart · Ethereum</small>
+          <b>DexScreener</b>
+          <span class="chan-cta" data-i18n="viewChart">View the chart ↗</span>
+        </span>
       </a>
     </div>
   </div>
@@ -328,15 +371,15 @@
 <footer class="footer">
   <div class="wrap foot-grid">
     <div class="foot-brand">
-      <span class="brand-mark lg"><img src="assets/logo.jpg?v=2" alt="Kekius Maximas logo" width="56" height="56"></span>
-      <div><strong>KEKIUS MAXIMAS</strong><small>$KEKIMAS · ETHEREUM · XMAS '26</small></div>
+      <span class="brand-mark"><img src="assets/logo.jpg?v=4" alt="" width="44" height="44" loading="lazy"></span>
+      <div><b>KEKIUS MAXIMAS</b><small>$KEKIMAS · Ethereum</small></div>
     </div>
     <nav class="foot-nav">
-      <a href="#carol"><b>I.</b> <span data-i18n="nav1">Carol</span></a>
-      <a href="#gallery"><b>II.</b> <span data-i18n="nav2">Gallery</span></a>
-      <a href="#ledger"><b>III.</b> <span data-i18n="nav3">Ledger</span></a>
-      <a href="#acquire"><b>IV.</b> <span data-i18n="nav4">Acquire</span></a>
-      <a href="#legion"><b>V.</b> <span data-i18n="nav5">Legion</span></a>
+      <a href="#arena"><b>I.</b> <span data-i18n="nav1">Living Arena</span></a>
+      <a href="#carol"><b>II.</b> <span data-i18n="nav2">Carol</span></a>
+      <a href="#gallery"><b>III.</b> <span data-i18n="nav3">Gallery</span></a>
+      <a href="#forger"><b>IV.</b> <span data-i18n="nav4">Forger</span></a>
+      <a href="#ledger"><b>V.</b> <span data-i18n="nav5">Status</span></a>
     </nav>
     <div class="foot-ca"><span class="ca-label">CA</span><code data-ca></code><button class="copy-btn sm" type="button" data-copy="ca"><span data-i18n="copy">Copy</span></button></div>
   </div>
@@ -351,6 +394,7 @@
   <a class="btn btn-gold" data-uniswap href="#" target="_blank" rel="noopener">$KEKIMAS · <span data-i18n="buyShort">Buy</span></a>
 </div>
 
+<!-- Artwork lightbox -->
 <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Artwork viewer">
   <button class="lb-close" id="lbClose" type="button" aria-label="Close">✕</button>
   <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous">‹</button>
@@ -360,8 +404,18 @@
   </figure>
   <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next">›</button>
 </div>
+
+<!-- Video lightbox -->
+<div class="lightbox vlbox" id="vlbox" hidden role="dialog" aria-modal="true" aria-label="Scene viewer">
+  <button class="lb-close" id="vlClose" type="button" aria-label="Close">✕</button>
+  <figure class="lb-fig">
+    <video id="vlVideo" data-video="lightbox" muted loop playsinline controls preload="none"></video>
+    <figcaption><span id="vlCap"></span><span class="lb-acts"><button class="btn btn-ghost btn-sm" id="vlReplay" type="button">↻ <span data-i18n="replay">Replay</span></button><a class="btn btn-gold btn-sm" id="vlDownload" href="#" download><span data-i18n="downloadMp4">Download MP4</span></a></span></figcaption>
+  </figure>
+</div>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
